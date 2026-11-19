@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Inter } from "next/font/google";
+// Injects privacy-preserving visitor and page view telemetry into the Next.js App Router
+import { Analytics } from "@vercel/analytics/next";
 import { seo, SITE_URL } from "@/content/site";
 import { Motion } from "@/components/Motion";
 import "./globals.css";
@@ -56,6 +58,11 @@ export const viewport: Viewport = {
 // Uses the visitor's saved choice, otherwise their device setting.
 const themeScript = `(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}var r=document.documentElement;r.classList.remove("light","dark");r.classList.add(t,"js")}catch(e){document.documentElement.classList.add("js")}})();`;
 
+/**
+ * Root application layout providing global typography, theme script, animations, and analytics
+ * @danishansari-dev children - Child page elements to render inside the body layout
+ * @returns The root HTML document element
+ */
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-IN" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
@@ -65,6 +72,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <Motion />
         {children}
+        {/* Collects privacy-friendly visitor and page view metrics for the Vercel Web Analytics dashboard */}
+        <Analytics />
       </body>
     </html>
   );
