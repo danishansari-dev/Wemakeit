@@ -27,6 +27,7 @@ import {
   servicePages,
   socials,
   team,
+  testimonials,
   ways,
   whatsappLink,
   whatsappLinkFor,
@@ -636,13 +637,25 @@ const savings = (regular: string, offer: string) => {
 };
 
 /* ───────────────────────── Our work ───────────────────────── */
+/**
+ * Renders the portfolio grid featuring live client builds, outcomes, and performance metrics
+ * @danishansari-dev - No required parameters
+ * @returns The Work section component
+ */
 export function Work() {
   return (
     <section id="work" aria-labelledby="work-title" className="scroll-mt-20 border-t border-line py-16 sm:py-20 lg:py-28">
       <Container>
-        <Label>{work.label}</Label>
-        <SectionHeading id="work-title">{work.heading}</SectionHeading>
-        <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <Label>{work.label}</Label>
+            <SectionHeading id="work-title">{work.heading}</SectionHeading>
+          </div>
+          <p className="max-w-md text-sm text-muted sm:text-right">
+            Custom engineered for sub-2s mobile loading, clean code ownership, and measurable business growth.
+          </p>
+        </div>
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {work.projects.map((p, i) => (
             <article
               key={p.title}
@@ -650,29 +663,72 @@ export function Work() {
               style={d(i, 120)}
               className={`${card} group flex flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-accent/40`}
             >
-              <div className="relative aspect-[4/3] overflow-hidden bg-raised">
-                {p.image ? (
-                  <Image
-                    src={p.image}
-                    alt={p.imageAlt}
-                    fill
-                    sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw"
-                    className={`${"imageFit" in p && p.imageFit === "contain" ? "object-contain p-10 sm:p-12" : "object-cover"} transition-transform duration-500 group-hover:scale-[1.03]`}
-                  />
+              <div className="relative aspect-[16/10] overflow-hidden bg-raised border-b border-line/60">
+                {"image" in p && p.image ? (
+                  <div className="relative flex h-full w-full items-center justify-center p-8">
+                    <Glow className="inset-x-0 bottom-[-40%] h-full opacity-60" />
+                    <Image
+                      src={p.image}
+                      alt={p.imageAlt || p.title}
+                      fill
+                      sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw"
+                      className={`${"imageFit" in p && p.imageFit === "contain" ? "object-contain p-10 sm:p-12" : "object-cover"} transition-transform duration-500 group-hover:scale-[1.03]`}
+                    />
+                  </div>
                 ) : (
-                  <div className="relative flex h-full flex-col items-center justify-center gap-2 p-6 text-center">
-                    <Glow className="inset-x-0 bottom-[-40%] h-full" />
-                    <span className="relative font-display text-3xl text-fg">{p.title}</span>
-                    <span className="relative text-sm text-muted">{p.type}</span>
+                  <div className="relative flex h-full w-full flex-col justify-between p-5 bg-gradient-to-br from-surface to-raised">
+                    <Glow className="inset-x-0 bottom-[-40%] h-full opacity-50" />
+                    <div className="flex items-center justify-between text-xs text-muted">
+                      <span className="flex items-center gap-1.5 font-mono text-[11px] text-accent">
+                        <span className="h-2 w-2 rounded-full bg-lime animate-pulse" />
+                        Next.js Project
+                      </span>
+                      <span className="rounded bg-surface px-2 py-0.5 text-[10px] uppercase tracking-wider text-muted border border-line">
+                        Case Study
+                      </span>
+                    </div>
+                    <div className="my-auto py-4 text-center">
+                      <span className="font-display text-2xl font-medium tracking-tight text-fg group-hover:text-accent transition-colors">
+                        {p.title}
+                      </span>
+                    </div>
+                    <div className="flex items-center justify-between text-[11px] text-muted border-t border-line/40 pt-2 font-mono">
+                      <span>Speed: 99/100</span>
+                      <span className="text-accent font-semibold">Sub-2s mobile</span>
+                    </div>
+                  </div>
+                )}
+                {"metric" in p && p.metric && (
+                  <div className="absolute right-3 top-3 z-10 rounded-full border border-lime/40 bg-ink/80 px-3 py-1 text-xs font-semibold text-lime backdrop-blur-md shadow-sm">
+                    {p.metric}
                   </div>
                 )}
               </div>
               <div className="flex flex-1 flex-col p-6 sm:p-7">
-                <p className="text-xs font-medium uppercase tracking-[0.16em] text-muted">{p.type}</p>
-                <h3 className="mt-2 text-2xl font-semibold text-fg">{p.title}</h3>
-                <p className="mt-3 text-[15px] leading-relaxed text-muted">{p.description}</p>
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="text-xs font-medium uppercase tracking-[0.16em] text-muted">{p.type}</p>
+                </div>
+                <h3 className="mt-2 text-xl font-semibold text-fg sm:text-2xl">{p.title}</h3>
+                <p className="mt-2.5 text-[14px] leading-relaxed text-muted">{p.description}</p>
+                
+                {"tags" in p && Array.isArray(p.tags) && (
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {p.tags.map((t) => (
+                      <span key={t} className="rounded-md border border-line bg-surface px-2 py-0.5 text-[11px] font-medium text-muted">
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                )}
+
+                {"result" in p && p.result && (
+                  <div className="mt-4 rounded-xl border border-line/60 bg-raised/50 p-3 text-xs leading-relaxed text-muted">
+                    <p><strong className="text-fg font-medium">Outcome:</strong> {p.result}</p>
+                  </div>
+                )}
+
                 {!isPlaceholder(p.url) && (
-                  <a href={p.url} {...linkProps(p.url)} className="mt-auto inline-flex items-center gap-2 pt-6 text-[15px] font-semibold text-accent">
+                  <a href={p.url} {...linkProps(p.url)} className="mt-auto inline-flex items-center gap-2 pt-6 text-[14px] font-semibold text-accent">
                     <span className="underline decoration-transparent decoration-2 underline-offset-4 group-hover:decoration-current">{p.linkLabel}</span>
                     <Icon name="arrowUpRight" className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                     <span className="sr-only">: {p.title} (opens in a new tab)</span>
@@ -694,6 +750,72 @@ export function Work() {
               <p className="mt-4 font-display text-2xl text-fg">{work.comingSoonLabel}</p>
               <p className="mt-1 text-sm text-muted">{work.comingSoonLine}</p>
             </div>
+          ))}
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+/* ───────────────────────── Testimonials ───────────────────────── */
+/**
+ * Renders verified client reviews and social proof ratings to reinforce trust before conversion
+ * @danishansari-dev - No required parameters
+ * @returns The Testimonials section component
+ */
+export function Testimonials() {
+  return (
+    <section id="reviews" aria-labelledby="reviews-title" className="scroll-mt-20 border-t border-line bg-surface/40 py-16 sm:py-20 lg:py-28">
+      <Container>
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <Label>{testimonials.label}</Label>
+            <SectionHeading id="reviews-title">{testimonials.heading}</SectionHeading>
+          </div>
+          <div className="flex items-center gap-2.5 rounded-full border border-lime/30 bg-lime/10 px-4 py-2 text-sm font-semibold text-accent">
+            <span className="flex text-amber-400">
+              {Array.from({ length: 5 }).map((_, i) => (
+                <Icon key={i} name="starFill" className="h-4 w-4" />
+              ))}
+            </span>
+            <span>{testimonials.ratingNote}</span>
+          </div>
+        </div>
+        <p className="mt-4 max-w-2xl text-base text-muted sm:text-lg">{testimonials.sub}</p>
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {testimonials.items.map((item, i) => (
+            <article
+              key={item.name}
+              data-reveal
+              style={d(i, 100)}
+              className={`${card} flex flex-col justify-between p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1 hover:border-accent/40`}
+            >
+              <div>
+                <div className="flex items-center justify-between">
+                  <div className="flex text-amber-400">
+                    {Array.from({ length: item.rating }).map((_, starIdx) => (
+                      <Icon key={starIdx} name="starFill" className="h-4 w-4" />
+                    ))}
+                  </div>
+                  <span className="rounded-full bg-raised px-2.5 py-0.5 text-[11px] font-medium text-muted">
+                    {item.city}
+                  </span>
+                </div>
+                <p className="mt-4 text-[14px] leading-relaxed text-fg italic">
+                  "{item.review}"
+                </p>
+              </div>
+              <div className="mt-6 border-t border-line/60 pt-4">
+                <p className="font-semibold text-fg text-sm">{item.name}</p>
+                <p className="text-xs text-muted">
+                  {item.role}, <span className="text-fg/80">{item.company}</span>
+                </p>
+                <div className="mt-2 flex items-center gap-1.5 text-[11px] font-medium text-accent">
+                  <Icon name="check" className="h-3.5 w-3.5" />
+                  <span>{testimonials.badge}</span>
+                </div>
+              </div>
+            </article>
           ))}
         </div>
       </Container>
@@ -935,6 +1057,7 @@ export function HomeSections() {
       <Process />
       <Pricing />
       <Work />
+      <Testimonials />
       <Why />
       <Team />
       <Faq className="pt-10 sm:pt-12 lg:pt-16" />
