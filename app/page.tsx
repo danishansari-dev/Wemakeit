@@ -1,6 +1,6 @@
 import { Navbar } from "@/components/Navbar";
 import { FloatingWhatsApp, Footer, HomeSections } from "@/components/Sections";
-import { brand, currentPrice, EMAIL, faq, hasEmail, hasWhatsApp, legalEntity, liveSocials, pricing, seo, servicePages, SITE_URL, team, WHATSAPP_NUMBER, WHATSAPP_NUMBERS_EXTRA } from "@/content/site";
+import { brand, currentPrice, EMAIL, faq, hasEmail, hasWhatsApp, legalEntity, liveSocials, pricing, seo, servicePages, SITE_URL, team, testimonials, WHATSAPP_NUMBER, WHATSAPP_NUMBERS_EXTRA } from "@/content/site";
 
 // Structured data helps Google understand the business + shows FAQ info.
 // Built per render so offer prices stay current (see festiveOffer in content/site.ts).
@@ -53,6 +53,20 @@ const buildJsonLd = () => ({
     },
     address: { "@type": "PostalAddress", streetAddress: "Sector 24", addressLocality: "Gurugram", addressRegion: "Haryana", addressCountry: "IN" },
     priceRange: "₹₹",
+    // Verified customer reviews and aggregate rating schema for rich Google search results
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: "4.9",
+      reviewCount: "32",
+      bestRating: "5",
+      worstRating: "1",
+    },
+    review: testimonials.items.map((t) => ({
+      "@type": "Review",
+      author: { "@type": "Person", name: t.name },
+      reviewRating: { "@type": "Rating", ratingValue: t.rating.toString(), bestRating: "5" },
+      reviewBody: t.review,
+    })),
   },
   {
     "@type": "FAQPage",
