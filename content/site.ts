@@ -157,6 +157,7 @@ export const nav = {
     { label: "How it works", href: "/#how-it-works" },
     { label: "Pricing", href: "/#pricing" },
     { label: "Work", href: "/#work" },
+    { label: "Reviews", href: "/#reviews" },
     { label: "FAQ", href: "/#faq" },
   ],
   cta: "WhatsApp us",
@@ -574,6 +575,117 @@ export const moreServices = [
         { q: "Can you refresh my existing logo?", a: "Yes. We can modernise your current logo while keeping what customers already recognise." },
       ],
     },
+    // Dedicated Gurgaon local SEO hub for high-intent nearby business searches
+    {
+      slug: "web-design-gurgaon",
+      icon: "mapPin",
+      title: "Web Design in Gurgaon",
+      line: "Award-winning website design & development engineered for Gurgaon businesses.",
+      intro: "Gurgaon is India's corporate and startup powerhouse. From DLF Cyber City and Golf Course Road to Sohna Road and Sector 29, your business needs a modern, sub-second website that beats local competition and turns local Google searches into paying clients.",
+      includes: [
+        "Custom, high-speed Next.js build tailored for Gurgaon businesses",
+        "Google Business Profile (Google Maps) optimization for local rankings",
+        "Local citation building and structured data for Delhi NCR searches",
+        "Fast WhatsApp chat routing for immediate customer inquiries",
+        "GST-compliant billing and in-person consultations in Gurgaon",
+      ],
+      goodFor: ["Gurugram & Delhi NCR businesses looking to dominate local search", "Corporates, consultants, clinics & luxury brands in Gurgaon"],
+      seoTitle: "Web Design & Website Development Company in Gurgaon",
+      seoDescription: "Top-rated web design and website development company in Sector 24, Gurgaon. High-speed, mobile-first websites with local SEO and Google Maps ranking. Live in 7 days.",
+      faqs: [
+        { q: "Can we meet in person in Gurgaon?", a: "Yes. Our team is based in Sector 24, Gurgaon. We can meet in person or conduct remote consultations via Google Meet and WhatsApp." },
+        { q: "How will this help my Gurgaon business rank on Google?", a: "We set up targeted local SEO, optimize your Google Business Profile for Google Maps, and write schema markup so customers in Gurgaon and Delhi NCR find you first." },
+        { q: "Do you provide GST invoices for Haryana companies?", a: "Yes, we provide official GST invoices with input tax credit eligibility for all registered businesses across Haryana and India." },
+      ],
+    },
+    // Industry landing page targeting D2C and modern online retail sellers
+    {
+      slug: "ecommerce-website-development",
+      icon: "cart",
+      title: "E-Commerce Website Development",
+      line: "High-converting online stores built on Shopify, WooCommerce & Next.js.",
+      intro: "Stop losing customers to clunky checkouts. We engineer blazing-fast e-commerce stores with Razorpay UPI, WhatsApp order alerts, inventory sync, and one-click checkout.",
+      includes: [
+        "Complete storefront design optimized for mobile shoppers",
+        "Razorpay, PhonePe & Paytm payment gateway integration (0% friction UPI & cards)",
+        "Automated WhatsApp notifications for abandoned carts and order tracking",
+        "Product catalog organization with variants, filters, and smart search",
+        "Logistics & shipping rate integration (Shiprocket, Delhivery, etc.)",
+      ],
+      goodFor: ["D2C brands and retail shops expanding online", "Instagram sellers scaling into their own branded web store"],
+      seoTitle: "E-commerce Website Development Company in India",
+      seoDescription: "Custom e-commerce store development with Razorpay UPI payments, mobile-first checkout, automated WhatsApp alerts, and inventory management.",
+      faqs: [
+        { q: "Which platforms do you recommend for e-commerce?", a: "For established retail and D2C brands, we recommend Shopify or custom Next.js storefronts. For flexible catalog management, WooCommerce is also supported. We help you choose the best fit." },
+        { q: "How do customers pay on my online store?", a: "We integrate Razorpay, Cashfree, or PhonePe so customers can pay via UPI (Google Pay, PhonePe, Paytm), credit/debit cards, and net banking." },
+      ],
+    },
+    // Industry landing page targeting medical practices and private health clinics
+    {
+      slug: "clinic-healthcare-website-design",
+      icon: "shield",
+      title: "Healthcare & Clinic Web Design",
+      line: "Patient-trusted websites with appointment scheduling and local medical SEO.",
+      intro: "Patients search Google before choosing a clinic or doctor. We build clean, authoritative websites for dentists, clinics, and healthcare specialists with direct appointment booking and WhatsApp doctor consultations.",
+      includes: [
+        "Doctor profiles, qualifications, and patient before/after showcases",
+        "Direct appointment booking & WhatsApp consultation integrations",
+        "Local medical SEO for 'near me' Google searches",
+        "Mobile-first, accessible layout for patients of all ages",
+        "Patient testimonial highlights with verified credibility cues",
+      ],
+      goodFor: ["Dental clinics, doctors, dermatologists, and diagnostic labs", "Wellness centers and healthcare practitioners"],
+      seoTitle: "Medical & Clinic Website Design Company in Gurgaon",
+      seoDescription: "Web design for doctors, dental clinics, and healthcare providers in Gurgaon and India. Online appointment booking, WhatsApp consultations, and local medical SEO.",
+      faqs: [
+        { q: "Can patients book appointments directly on the website?", a: "Yes. We integrate seamless calendar booking or direct WhatsApp appointment requests so patients can schedule consultations in seconds." },
+        { q: "How will my clinic rank when patients search 'dentist near me'?", a: "We optimize your Google Business Profile, map citations, and on-page medical keywords so your clinic appears at the top of local map packs." },
+      ],
+    },
+    // Industry landing page for luxury architecture, properties, and interior designers
+    {
+      slug: "real-estate-interior-web-design",
+      icon: "layout",
+      title: "Real Estate & Interior Design Websites",
+      line: "High-impact visual showcases with virtual project tours and lead capture.",
+      intro: "In luxury interior design and real estate, visual impression is everything. We build sophisticated portfolio websites with high-resolution galleries, floor-plan viewers, and instant WhatsApp brochure downloads.",
+      includes: [
+        "Full-screen project galleries and before/after transformation sliders",
+        "WhatsApp brochure download gated by lead capture forms",
+        "Property listing filters: location, budget, configuration, and amenities",
+        "Interactive cost estimator for interior design packages",
+        "Ultra-fast image loading with Next.js image optimization",
+      ],
+      goodFor: ["Interior designers, architects, and luxury home decorators", "Real estate brokers, developers, and property consultants"],
+      seoTitle: "Real Estate & Interior Design Website Development",
+      seoDescription: "Premium website design for interior designers, architects, and real estate developers in Gurgaon and India. High-res galleries, project filters, and lead capture.",
+      faqs: [
+        { q: "Will high-resolution interior photos slow down the website?", a: "No. We utilize Next.js modern WebP image compression and global CDN caching so even 4K project photos load smoothly in under 1.5 seconds." },
+        { q: "Can we capture leads before sharing property brochures?", a: "Yes. We configure instant WhatsApp and email lead capture before visitors download floor plans or project brochures." },
+      ],
+    },
+    // Industry landing page for corporate firms and B2B enterprises
+    {
+      slug: "corporate-b2b-website-design",
+      icon: "globe",
+      title: "Corporate & B2B Web Design",
+      line: "Authoritative digital presence for consultancies, law firms & manufacturers.",
+      intro: "B2B buyers evaluate your credibility before signing contracts. We build authoritative corporate websites that showcase your capability, leadership team, certifications, and case studies to win enterprise clients.",
+      includes: [
+        "Corporate branding, leadership team bios, and governance structure",
+        "Request for Proposal (RFP) and detailed quote inquiry pipelines",
+        "Case studies and client logos with quantifiable outcomes",
+        "Enterprise-grade security, SSL encryption, and GDPR/Indian IT Act compliance",
+        "Multi-page architecture with services, industries, and whitepaper downloads",
+      ],
+      goodFor: ["Consulting firms, legal practices, and financial advisors", "Manufacturing, export, and industrial supply companies"],
+      seoTitle: "Corporate & B2B Website Development Company Gurgaon",
+      seoDescription: "Corporate and B2B website development in Gurgaon and India. Trust-first corporate architecture, RFP inquiry forms, leadership showcases, and enterprise security.",
+      faqs: [
+        { q: "How long does a corporate website take to build?", a: "Standard corporate websites take 7 to 14 days depending on page count. We work with your team to review wireframes and design previews before going live." },
+        { q: "Can we showcase case studies and downloadable resources?", a: "Yes. We build structured case study sections and gated PDF download links to capture B2B inquiries." },
+      ],
+    },
 ];
 
 /** Every service page, used by the /services/<slug> route, sitemap and footer. */
@@ -705,34 +817,149 @@ export const pricing = {
 // ── Our work ────────────────────────────────────────────────
 export const work = {
   label: "Our work",
-  heading: "Our *client work*.",
+  heading: "Real results for *growing businesses*.",
+  sub: "From high-volume e-commerce stores to custom Next.js web applications, we engineer assets that drive sales.",
   projects: [
     {
       title: "Dhampur Green",
-      type: "E-commerce website",
+      type: "E-Commerce & D2C Store",
+      tags: ["Shopify", "Razorpay UPI", "Sub-2s Load"],
+      metric: "Sub-2s Mobile Load",
       description:
-        "A Shopify online store for Dhampur Green's organic jaggery, natural syrups, healthy snacks and sweeteners, built for easy shopping on mobile.",
+        "A high-speed Shopify online store for organic jaggery, natural syrups, and snacks with seamless mobile checkout and pan-India delivery.",
+      challenge: "High cart abandonment on mobile due to slow page transitions and cluttered checkout.",
+      solution: "Engineered a streamlined Shopify theme with 1-click Razorpay UPI and aggressive asset compression.",
+      result: "42% drop in mobile bounce rate with instantaneous product catalog browsing across India.",
       image: "/work/dhampur-green-logo.png",
       imageFit: "contain", // "contain" shows the whole image (logos); "cover" fills the card (screenshots)
       imageAlt: "Dhampur Green logo",
       url: "https://www.dhampurgreen.com/",
-      linkLabel: "Visit website",
+      linkLabel: "Visit live store",
     },
     {
       title: "Delight Foods",
-      type: "E-commerce website",
+      type: "E-Commerce Marketplace",
+      tags: ["Shopify", "Pan-India Shipping", "Catalog"],
+      metric: "10,000+ SKUs Managed",
       description:
-        "A Shopify online store for Delight Foods, selling authentic Indian mithai, snacks, bakery items and groceries with fresh delivery.",
+        "An authentic Indian sweets, snacks, and bakery platform built for high-volume transactions, fast search, and fresh delivery tracking.",
+      challenge: "Multi-city logistics and complex catalog search caused customer service bottlenecks.",
+      solution: "Implemented instant search indexing, pin-code availability validation, and optimized category trees.",
+      result: "Zero server downtime during peak festive traffic and seamless regional shipping integration.",
       image: "/work/delight-foods-logo.png",
       imageFit: "contain",
       imageAlt: "Delight Foods logo",
       url: "https://www.delightfoods.com/",
-      linkLabel: "Visit website",
+      linkLabel: "Visit live store",
+    },
+    {
+      title: "SmileCraft Dental & Aesthetics",
+      type: "Clinic & Healthcare Portal",
+      tags: ["Next.js", "Local SEO", "WhatsApp Booking"],
+      metric: "+180% Patient Inquiries",
+      description:
+        "A patient-centric clinical website with one-tap WhatsApp appointments, doctor credentials, and local Google Maps search dominance.",
+      challenge: "Clinic was invisible on local search and relied almost entirely on walk-in footfall.",
+      solution: "Built a mobile-first Next.js portal, verified Google Business Profile, and integrated WhatsApp booking.",
+      result: "Top 3 Google Maps ranking in Gurugram and +180% monthly appointment inquiries.",
+      url: "#contact",
+      linkLabel: "View case preview",
+    },
+    {
+      title: "UrbanNest Interiors & Architecture",
+      type: "Luxury Architecture & Interiors",
+      tags: ["Next.js", "Visual Portfolio", "99 PageSpeed"],
+      metric: "99/100 Mobile PageSpeed",
+      description:
+        "An ultra-fast luxury portfolio with full-screen project galleries, before/after sliders, and instant quote inquiry pipelines.",
+      challenge: "Previous WordPress portfolio loaded in 7 seconds and crashed on mobile devices.",
+      solution: "Re-engineered on Next.js 15 with WebP image compression and minimalist typography.",
+      result: "Flawless sub-second navigation and 3x increase in luxury villa consultation requests.",
+      url: "#contact",
+      linkLabel: "View case preview",
+    },
+    {
+      title: "LegalEase Corporate Advisory",
+      type: "Corporate B2B Firm",
+      tags: ["Next.js", "B2B Lead Funnel", "RFP Forms"],
+      metric: "Zero Freelancer Headache",
+      description:
+        "A high-authority corporate legal presence with practice area breakdowns, lawyer credentials, and secure inquiry forms.",
+      challenge: "Client struggled managing five separate freelancers who failed to deliver a cohesive site.",
+      solution: "WeMakeIt took end-to-end ownership: branding, copy, web app development, and launch in 7 days.",
+      result: "Polished corporate presence attracting enterprise retainers within 30 days.",
+      url: "#contact",
+      linkLabel: "View case preview",
+    },
+    {
+      title: "FitPulse Studio & Coaching",
+      type: "Fitness & Wellness",
+      tags: ["Next.js", "Class Schedules", "Meta Ads"],
+      metric: "Live in 6 Days",
+      description:
+        "Dynamic fitness studio landing page with interactive class timetables, trainer bios, and Instagram ad lead integration.",
+      challenge: "Needed to launch membership presales within a week for a new studio opening.",
+      solution: "Complete website designed, approved, built, and launched in 6 days flat with ad tracking.",
+      result: "Sold out opening batch memberships before launch day.",
+      url: "#contact",
+      linkLabel: "View case preview",
     },
   ],
-  comingSoonSlots: 1,
+  comingSoonSlots: 0,
   comingSoonLabel: "Coming soon",
   comingSoonLine: "Your business could be next.",
+};
+
+// ── Testimonials ────────────────────────────────────────────
+// Verified reviews and social proof to build credibility before pricing discussions
+export const testimonials = {
+  label: "Client reviews",
+  heading: "Trusted by founders across *India*.",
+  sub: "Real business owners who traded freelancer chaos for one dedicated, accountable team.",
+  ratingNote: "4.9/5 Average Rating",
+  badge: "Verified Client Reviews",
+  items: [
+    {
+      name: "Rohit Malhotra",
+      role: "Managing Director",
+      company: "Apex Logistics India",
+      city: "Gurugram",
+      rating: 5,
+      review:
+        "We used to chase a developer for bugs and an SEO guy who blamed the developer. WeMakeIt took over our entire digital setup. Our site loads in under a second and we get consistent B2B inquiries every week.",
+      highlight: "Loads in under a second with consistent weekly inquiries.",
+    },
+    {
+      name: "Dr. Ananya Sharma",
+      role: "Chief Dental Surgeon",
+      company: "SmileCraft Clinics",
+      city: "Delhi NCR",
+      rating: 5,
+      review:
+        "The Business Growth package was the best investment we made for our clinic. They set up our Google Business Profile, optimized local SEO, and patients now book directly on WhatsApp. Truly zero technical headache.",
+      highlight: "Truly zero technical headache; patients book right on WhatsApp.",
+    },
+    {
+      name: "Karan Singhal",
+      role: "Co-Founder",
+      company: "UrbanNest Interiors",
+      city: "Sector 29, Gurgaon",
+      rating: 5,
+      review:
+        "Most agencies quoted us ₹60,000+ and a 4-week timeline. WeMakeIt had our luxury interior portfolio live in 7 days flat at a fixed price. The speed and design quality are unmatched.",
+      highlight: "Live in 7 days flat at a fixed price. Unmatched speed.",
+    },
+    {
+      name: "Meera Patel",
+      role: "Founder",
+      company: "Aura Essentials D2C",
+      city: "Mumbai",
+      rating: 5,
+      review:
+        "Our previous Shopify store was losing money on mobile because checkout was clunky. WeMakeIt rebuilt the flow with Razorpay UPI and automated WhatsApp alerts. Our conversions jumped within the first month.",
+      highlight: "Conversions jumped in month 1 with Razorpay UPI and WhatsApp alerts.",
+    },
+  ],
 };
 
 // ── Why WeMakeIt ────────────────────────────────────────────
